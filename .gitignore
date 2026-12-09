@@ -1,0 +1,21 @@
+# Compiled Java files
+*.class
+bin/
+
+# Eclipse workspace metadata
+.metadata/
+
+# Build output
+build/
+target/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment variables and secrets
+.env
+.env.*
